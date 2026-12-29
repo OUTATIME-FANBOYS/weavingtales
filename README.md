@@ -14,8 +14,8 @@ npm run dev
 - `develop`: day-to-day work.
 - `main`: what is live. Update it with a pull request from `develop` once the build check passes.
 
-GitHub branch rules are not available for this private repository on the free plan.
-After cloning, turn on the local hook that blocks force-pushes and deletion of `main` and `develop`:
+GitHub rules block force-pushes and deletion of both branches, and `main` accepts changes only through a pull request.
+A local hook also stops force-pushes and deletion before they leave your machine:
 
 ```sh
 git config core.hooksPath .githooks
