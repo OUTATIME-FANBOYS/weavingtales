@@ -9,6 +9,16 @@ npm install
 npm run dev
 ```
 
+## Code layout
+
+The page is static. Components are TypeScript functions that return HTML, rendered into `index.html` at build time.
+
+- `src/content.ts`: all the words on the page.
+- `src/components/`: `atoms`, `molecules`, `organisms` and `templates`, each with its CSS alongside.
+- `*.client.ts`: the parts that run in the browser.
+- `src/art/`: the stitched drawings.
+- `src/styles/`: colours, fonts and base rules; `index.css` sets the stylesheet order.
+
 ## Branches
 
 - `develop`: day-to-day work.

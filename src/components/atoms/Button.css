@@ -1,0 +1,6 @@
+.button { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 28px; border: 2px solid transparent; border-radius: 999px; font: 700 17px var(--body); text-decoration: none; cursor: pointer; }
+.solid { background: var(--rose); color: #fff; }
+.solid:hover { background: #7d1f43; }
+.solid:disabled { opacity: 0.6; cursor: wait; }
+.dashed { border: 2px dashed var(--rose); background: transparent; color: var(--rose); }
+.dashed:hover { background: #fbe3ea; }

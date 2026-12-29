@@ -1,0 +1,11 @@
+:root {
+  --ground: #fcf1f0;
+  --paper: #fffaf8;
+  --lilac: #f3e8f4;
+  --ink: #3d2b3d;
+  --soft: #6a566a;
+  --rose: #a32e5c;
+  --display: 'Limelight', Georgia, serif;
+  --script: 'Story Script', cursive;
+  --body: 'Nunito Sans Variable', system-ui, sans-serif;
+}
