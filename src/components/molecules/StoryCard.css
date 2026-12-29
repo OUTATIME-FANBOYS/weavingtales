@@ -1,0 +1,8 @@
+.card { position: absolute; inset: 0; background: var(--paper); transition: transform 0.45s ease; }
+.card svg { display: block; width: 100%; height: 100%; }
+.card.gone { transform: translateX(-102%); }
+.card.dragging { transition: none; }
+
+@media (prefers-reduced-motion: reduce) {
+  .card { transition: none; }
+}

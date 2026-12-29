@@ -1,0 +1,32 @@
+---
+import { loadContent } from '../cms/content'
+import { StoryPage } from '../components/templates/StoryPage'
+import large from '../assets/hero.webp'
+import small from '../assets/hero-800.webp'
+
+const page = StoryPage(await loadContent(), { large: large.src, small: small.src })
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Weaving Tales · Anjali Tiwari, storyteller</title>
+    <meta name="description" content="Anjali Tiwari is an educator, storyteller and trained Kamishibai performer." />
+    <link rel="canonical" href="https://weavingtales.space/" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Weaving Tales" />
+    <meta property="og:description" content="Stories, told slowly and stitched with care." />
+    <meta property="og:url" content="https://weavingtales.space/" />
+    <meta property="og:image" content="https://weavingtales.space/og.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+  </head>
+  <body>
+    <Fragment set:html={page} />
+    <script>
+      import '../main'
+    </script>
+  </body>
+</html>

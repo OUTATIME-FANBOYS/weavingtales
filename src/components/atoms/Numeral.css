@@ -1,0 +1,1 @@
+.numeral { position: absolute; top: -70px; right: 0; font: 400 clamp(130px, 24vw, 260px)/1 var(--display); color: var(--ink); opacity: 0.06; pointer-events: none; }

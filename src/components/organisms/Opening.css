@@ -1,0 +1,11 @@
+.opening { display: flex; flex-direction: column; justify-content: space-between; min-height: calc(100svh - 100px); overflow: hidden; }
+.opening-text { display: flex; flex: 1; flex-direction: column; align-items: center; justify-content: center; gap: 14px; padding-block: 8px 24px; text-align: center; }
+.opening img { display: block; width: auto; max-width: 100%; height: min(36svh, 440px); object-fit: cover; aspect-ratio: 3 / 2; mask-image: radial-gradient(closest-side, #000 82%, transparent); }
+.opening h1 { font-size: clamp(36px, min(7vw, 9svh), 84px); }
+.cue { font-size: 24px; text-decoration: none; }
+
+@media (max-width: 600px) {
+  .opening { min-height: calc(100svh - 148px); }
+  .opening img { width: calc(100% + 40px); max-width: none; height: 27svh; aspect-ratio: auto; }
+  .opening-text { gap: 10px; padding-bottom: 12px; }
+}

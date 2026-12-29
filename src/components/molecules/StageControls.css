@@ -1,0 +1,3 @@
+.controls { display: flex; align-items: center; justify-content: center; gap: 18px; }
+.controls button:disabled { opacity: 0.4; cursor: default; }
+.count { min-width: 4em; font-size: 15px; color: var(--soft); }
