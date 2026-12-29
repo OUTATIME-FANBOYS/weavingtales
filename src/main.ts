@@ -2,6 +2,9 @@ import '@fontsource/limelight'
 import '@fontsource/story-script'
 import '@fontsource-variable/nunito-sans'
 import './style.css'
+import { initStage } from './stage'
+
+initStage(document.querySelector<HTMLElement>('.stage')!)
 
 const form = document.querySelector<HTMLFormElement>('#enquiry')!
 const status = document.querySelector<HTMLParagraphElement>('#form-status')!
