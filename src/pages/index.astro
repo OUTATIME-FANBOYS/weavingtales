@@ -1,3 +1,12 @@
+---
+import { loadContent } from '../cms/content'
+import { StoryPage } from '../components/templates/StoryPage'
+import large from '../assets/hero.webp'
+import small from '../assets/hero-800.webp'
+
+const page = StoryPage(await loadContent(), { large: large.src, small: small.src })
+---
+
 <!doctype html>
 <html lang="en">
   <head>
@@ -15,7 +24,9 @@
     <meta name="twitter:card" content="summary_large_image" />
   </head>
   <body>
-    <!--page-->
-    <script type="module" src="/src/main.ts"></script>
+    <Fragment set:html={page} />
+    <script>
+      import '../main'
+    </script>
   </body>
 </html>

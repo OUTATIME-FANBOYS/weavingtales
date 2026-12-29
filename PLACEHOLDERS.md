@@ -9,3 +9,5 @@ The text below was drafted to fill the page. None of it comes from Anjali.
 - Invite: the list of venues
 
 No photos are used yet.
+
+The text is in `content/home/` and can be changed in the editor at `/keystatic`.

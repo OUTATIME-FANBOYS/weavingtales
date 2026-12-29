@@ -1,0 +1,40 @@
+opening:
+  headline: Pull up a cushion.
+  intro: >-
+    Stories by Anjali Tiwari, educator, storyteller and trained Kamishibai
+    performer.
+  cue: follow the thread ↓
+  imageAlt: weavingtales embroidered in rainbow thread, with a spool and a needle
+tellerTitle: Every tale begins with a single thread.
+taleTitle: Slide the cards. Hear a tiny tale.
+tale:
+  - caption: A spool of red thread sat on a windowsill, wishing for somewhere to go.
+    drawing: windowsill
+  - caption: One windy morning, it tipped over the edge and rolled away.
+    drawing: windy
+  - caption: It ran up the hill and down again, and the birds came to see.
+    drawing: hill
+  - caption: Whoever found the thread followed it, until they all sat down together.
+    drawing: together
+ways:
+  - title: Kamishibai
+    body: >-
+      Japanese paper theatre: picture cards slide through a wooden frame as the
+      story is told.
+    thread: rose
+  - title: Chai aur Kahani
+    body: Warm cups, unhurried company and stories passed around the circle.
+    thread: amber
+  - title: Dhaage
+    body: >-
+      A shared venture, bringing people together through the threads of their
+      stories.
+    thread: leaf
+  - title: For schools
+    body: >-
+      Story sessions and workshops that invite classrooms to listen, imagine and
+      tell.
+    thread: iris
+inviteTitle: Bring a story to your circle.
+inviteIntro: Schools, libraries, festivals and living rooms. Tell me who will be listening.
+footer: Weaving Tales · weavingtales.space

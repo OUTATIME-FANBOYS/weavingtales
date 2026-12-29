@@ -1,4 +1,5 @@
-// Drawings for the placeholder tale, one per caption in content.ways.tale.
+// Drawings that a story card can use. Their names in the editor are in options.ts.
+import type { Drawing } from './options'
 import { bird, cat, disc, person, spool, stitch, tones } from './shapes'
 
 const scene = (inner: string, sky: string) =>
@@ -42,4 +43,4 @@ const together = scene(
   '#ebe7f6',
 )
 
-export const scenes = [windowsill, windy, hill, together]
+export const scenes: Record<Drawing, string> = { windowsill, windy, hill, together }
